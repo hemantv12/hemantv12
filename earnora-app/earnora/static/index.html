@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="EARNORA — a transparent global marketplace for real work, verified earnings and responsible payouts.">
+  <title>EARNORA — Your Skills. Your Opportunities. Your Earnings.</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/white-theme.css">
+  <link rel="stylesheet" href="/static/white-theme.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="EARNORA home"><span class="brand-mark">E</span><span>EARNORA<span class="brand-dot">.</span></span></a>
+    <nav id="public-nav" class="public-nav">
+      <a href="#how">How it works</a><a href="#opportunities">Opportunities</a><a href="#trust">Trust & payouts</a><a href="#pricing">Membership</a>
+    </nav>
+    <div class="top-actions"><span id="account-name" class="account-name hidden"></span><button id="login-open" class="btn btn-ghost">Log in</button><button id="register-open" class="btn btn-primary">Get started <span>↗</span></button><button id="logout-btn" class="btn btn-ghost hidden">Log out</button><button id="mobile-menu" class="icon-btn" aria-label="Open navigation">☰</button></div>
+  </header>
+
+  <main id="public-view">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> A more transparent way to work online</div>
+        <h1>Your skills.<br><span class="gradient-text">Your opportunities.</span><br>Your earnings.</h1>
+        <p class="hero-lede">A global work marketplace built around real client budgets, verified tasks and clear payment records. Find work that values what you can do.</p>
+        <div class="hero-actions"><button class="btn btn-primary btn-lg" id="hero-join">Join EARNORA <span>↗</span></button><a class="btn btn-outline btn-lg" href="#how">See how it works</a></div>
+        <div class="hero-assurance"><span class="check-ring">✓</span><span>No guaranteed-income claims. No recruitment-based rewards. Just funded work and transparent rules.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="glass-card earning-card">
+          <div class="card-top"><span class="tiny-label">WORKFLOW OVERVIEW</span><span class="live-dot">● PROCESS GUIDE</span></div>
+          <div class="workflow-title">One clear path from work to payment.</div>
+          <div class="workflow-step done"><span class="step-icon">✓</span><div><b>Client funds a project</b><small>Funds verified before work goes live</small></div><span class="step-tag">Verified</span></div>
+          <div class="workflow-line"></div>
+          <div class="workflow-step done"><span class="step-icon">✓</span><div><b>Member completes the work</b><small>Submission reviewed against the brief</small></div><span class="step-tag">Reviewed</span></div>
+          <div class="workflow-line"></div>
+          <div class="workflow-step current"><span class="step-icon">↗</span><div><b>Earnings enter the ledger</b><small>Fee and net amount shown separately</small></div><span class="step-tag pending-tag">On approval</span></div>
+          <div class="workflow-foot"><span>Built for clarity</span><span>01 — 03</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon purple">✦</span><span><b>Global opportunities</b><small>Skills-first matching</small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon green">⌁</span><span><b>Ledger-backed</b><small>Traceable earnings</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats-strip section-wrap">
+      <div class="stat-cell"><span class="stat-number" id="stat-members">—</span><span class="stat-label">Registered members</span></div>
+      <div class="stat-cell"><span class="stat-number" id="stat-clients">—</span><span class="stat-label">Client accounts</span></div>
+      <div class="stat-cell"><span class="stat-number" id="stat-projects">—</span><span class="stat-label">Open funded projects</span></div>
+      <div class="stat-cell"><span class="stat-number" id="stat-tasks">—</span><span class="stat-label">Open funded tasks</span></div>
+      <p class="stat-note">Live database counts. No invented success metrics.</p>
+    </section>
+
+    <section id="opportunities" class="section-wrap section-block">
+      <div class="section-heading"><div><div class="eyebrow">THE MARKETPLACE</div><h2>Real work. <span class="gradient-text">Many ways to contribute.</span></h2></div><p>Explore the categories that can become genuine, budget-backed assignments as client demand arrives.</p></div>
+      <div class="category-grid">
+        <article class="category-card"><span class="category-icon icon-purple">✳</span><h3>Creative & design</h3><p>Graphic design, presentations, motion and digital assets.</p><span class="category-arrow">↗</span></article>
+        <article class="category-card"><span class="category-icon icon-blue">⌘</span><h3>Digital services</h3><p>Web development, SEO, product pages and online support.</p><span class="category-arrow">↗</span></article>
+        <article class="category-card"><span class="category-icon icon-orange">✎</span><h3>Content & research</h3><p>Writing, transcription, product research and structured data.</p><span class="category-arrow">↗</span></article>
+        <article class="category-card"><span class="category-icon icon-green">◈</span><h3>Microtasks</h3><p>Small, clearly defined tasks with stated quality requirements.</p><span class="category-arrow">↗</span></article>
+        <article class="category-card"><span class="category-icon icon-pink">✦</span><h3>AI-assisted services</h3><p>Human-reviewed marketing, copy and creative production.</p><span class="category-arrow">↗</span></article>
+        <article class="category-card"><span class="category-icon icon-yellow">↗</span><h3>Digital products</h3><p>Original templates, guides and downloadable creative assets.</p><span class="category-arrow">↗</span><span class="coming-soon">Connector phase</span></article>
+      </div>
+    </section>
+
+    <section id="how" class="section-wrap section-block how-section">
+      <div class="section-heading centered"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>From opportunity to <span class="gradient-text">verified earnings.</span></h2><p>Every payable assignment follows a transparent process. No money is created by sign-ups or recruitment.</p></div>
+      <div class="process-grid">
+        <div class="process-item"><div class="process-no">01</div><div class="process-icon">⌕</div><h3>Find a match</h3><p>Members create a skills profile and discover relevant work by category, language and eligibility.</p></div>
+        <div class="process-item"><div class="process-no">02</div><div class="process-icon">▤</div><h3>Client funds the work</h3><p>Client budgets are checked before an assignment is listed as available to earn from.</p></div>
+        <div class="process-item"><div class="process-no">03</div><div class="process-icon">✓</div><h3>Submit & get reviewed</h3><p>Work is reviewed against the brief. Rejected or disputed work is not counted as payable.</p></div>
+        <div class="process-item"><div class="process-no">04</div><div class="process-icon">⇢</div><h3>Track your payout</h3><p>Approved earnings appear in the ledger. Eligible withdrawals are processed on the weekly cycle.</p></div>
+      </div>
+    </section>
+
+    <section id="trust" class="section-wrap section-block trust-section">
+      <div class="trust-copy"><div class="eyebrow">TRUST IS THE PRODUCT</div><h2>Money should be <span class="gradient-text">traceable.</span></h2><p>EARNORA separates membership revenue, client project funds, worker liabilities and platform commission. Every financial change is recorded as a balanced ledger transaction.</p>
+        <div class="trust-points"><div><span>✓</span><b>Funded before publishing</b><small>Client-funded assignments are not shown as payable until cleared funds are verified.</small></div><div><span>✓</span><b>No recruitment payouts</b><small>New member fees never finance old members' earnings.</small></div><div><span>✓</span><b>Clear withdrawal states</b><small>Requested, approved, processing, paid and failed are separate states.</small></div></div>
+      </div>
+      <div class="ledger-card"><div class="ledger-head"><div><span class="tiny-label">ILLUSTRATIVE ACCOUNTING FLOW</span><h3>How a funded ₹1,000 task is recorded</h3></div><span class="ledger-lock">⌑</span></div><div class="ledger-row"><span class="ledger-dot blue"></span><div><b>Client funds</b><small>Cleared client budget</small></div><strong>₹1,000.00</strong></div><div class="ledger-row"><span class="ledger-dot purple"></span><div><b>Member payable</b><small>After example 10% fee</small></div><strong>₹900.00</strong></div><div class="ledger-row"><span class="ledger-dot orange"></span><div><b>Platform commission</b><small>Shown separately</small></div><strong>₹100.00</strong></div><div class="ledger-balance"><span>Debits = Credits</span><b>₹1,000.00</b></div><small class="ledger-disclaimer">Illustrative accounting example only, not a real transaction or earning claim.</small></div>
+    </section>
+
+    <section id="pricing" class="section-wrap section-block pricing-section">
+      <div class="section-heading centered"><div class="eyebrow">MEMBERSHIP</div><h2>One clear plan. <span class="gradient-text">No income promises.</span></h2><p>Membership unlocks platform access and participation features. It does not buy a guaranteed job or a guaranteed return.</p></div>
+      <div class="pricing-card"><div><span class="plan-badge">STANDARD MEMBERSHIP</span><h3>Built for serious contributors.</h3><p>Discover suitable work, manage applications, track approved earnings and request eligible payouts.</p></div><div class="price-side"><div class="price"><span>₹</span>299<small>/ month</small></div><button id="pricing-join" class="btn btn-primary btn-full">Get started <span>↗</span></button><small>Activation only after payment confirmation.</small></div></div>
+    </section>
+
+    <section class="section-wrap section-block final-cta"><div><div class="eyebrow">BUILD YOUR NEXT CHAPTER</div><h2>Bring your skills to the table.</h2><p>Join a marketplace that makes the rules, workflow and payment status easier to understand.</p></div><button class="btn btn-light btn-lg" id="final-join">Create your account ↗</button></section>
+  </main>
+
+  <main id="app-view" class="app-shell hidden">
+    <aside class="sidebar"><div class="side-brand"><span class="brand-mark">E</span><span>EARNORA<span class="brand-dot">.</span></span></div><div class="side-label">WORKSPACE</div><nav id="side-nav" class="side-nav"></nav><div class="side-bottom"><div class="side-help"><span class="help-icon">?</span><div><b>Need a hand?</b><small>Our support team can help.</small></div></div><button class="side-profile" id="side-profile"><span class="avatar" id="avatar-initial">E</span><span><b id="side-user-name">Account</b><small id="side-user-role">Member</small></span><span class="profile-more">•••</span></button></div></aside>
+    <section class="workspace"><div class="workspace-top"><div><div class="breadcrumb">WORKSPACE <span>/</span> <b id="current-section">Overview</b></div><h1 id="page-title">Good to see you.</h1></div><div class="workspace-top-actions"><span class="top-date" id="today-label"></span><button class="icon-btn notification-btn" id="notifications-btn" aria-label="Notifications">♧<i id="notification-indicator"></i></button></div></div><div id="app-content" class="app-content"><div class="loading-state">Loading your workspace…</div></div></section>
+  </main>
+
+  <div id="modal-root" class="modal-root hidden"><div class="modal-backdrop" data-close="1"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" data-close="1" aria-label="Close">×</button><div id="modal-content"></div></section></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <footer class="footer"><div class="footer-inner"><a class="brand" href="/"><span class="brand-mark">E</span><span>EARNORA<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> EARNORA. Transparent work, thoughtfully built.</span><div><a href="#trust">Trust Center</a><a href="#pricing">Membership</a><a href="mailto:support@earnora.example">Contact</a></div></div><p class="footer-disclaimer">EARNORA does not guarantee work, daily income or investment returns. Opportunities depend on genuine client demand, funded budgets, eligibility and approved submissions.</p></footer>
+</body>
+</html>
