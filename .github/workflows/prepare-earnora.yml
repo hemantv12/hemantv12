@@ -4,7 +4,7 @@ on:
     branches:
       - earnora-preview
     paths:
-      - ".deploy/EARNORA-release.zip.b64"
+      - ".deploy/part-*.b64"
 permissions:
   contents: write
 jobs:
@@ -17,8 +17,10 @@ jobs:
           ref: earnora-preview
       - name: Expand application source
         run: |
+          set -euo pipefail
+          cat .deploy/part-*.b64 > /tmp/earnora-release.zip.b64
+          base64 --decode /tmp/earnora-release.zip.b64 > /tmp/earnora-release.zip
           mkdir -p /tmp/earnora-src
-          base64 --decode .deploy/EARNORA-release.zip.b64 > /tmp/earnora-release.zip
           unzip -q /tmp/earnora-release.zip -d /tmp/earnora-src
           rm -rf earnora-app
           mkdir -p earnora-app
