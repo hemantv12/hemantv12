@@ -1,0 +1,35 @@
+name: Prepare EARNORA application source
+on:
+  push:
+    branches:
+      - earnora-preview
+    paths:
+      - ".deploy/EARNORA-release.zip.b64"
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout deployment branch
+        uses: actions/checkout@v4
+        with:
+          ref: earnora-preview
+      - name: Expand application source
+        run: |
+          mkdir -p /tmp/earnora-src
+          base64 --decode .deploy/EARNORA-release.zip.b64 > /tmp/earnora-release.zip
+          unzip -q /tmp/earnora-release.zip -d /tmp/earnora-src
+          rm -rf earnora-app
+          mkdir -p earnora-app
+          cp -R /tmp/earnora-src/earnora-release/. earnora-app/
+          rm -f earnora-app/.env
+          rm -rf earnora-app/.pytest_cache
+          find earnora-app -type d -name __pycache__ -prune -exec rm -rf {} +
+      - name: Commit application source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add earnora-app
+          git commit -m "Add EARNORA full-stack application source" || echo "No source changes"
+          git push origin HEAD:earnora-preview
